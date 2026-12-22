@@ -3,7 +3,7 @@ entries:
   mariadb:
   - apiVersion: v1
     appVersion: 10.6.24
-    created: "2026-11-17T12:13:31.757896981Z"
+    created: "2026-12-22T03:42:41.78869194Z"
     description: Fast, reliable, scalable, and easy to use open-source relational
       database system. MariaDB Server is intended for mission-critical, heavy-load
       production systems as well as for embedding into mass-deployed software. Highly
@@ -15,7 +15,7 @@ entries:
     version: 7.10.1
   - apiVersion: v1
     appVersion: 10.6.24
-    created: "2026-11-17T12:13:31.756188291Z"
+    created: "2026-12-22T03:42:41.787623765Z"
     description: Fast, reliable, scalable, and easy to use open-source relational
       database system. MariaDB Server is intended for mission-critical, heavy-load
       production systems as well as for embedding into mass-deployed software. Highly
@@ -27,7 +27,7 @@ entries:
     version: 7.10.0
   - apiVersion: v1
     appVersion: 10.6.24
-    created: "2026-11-17T12:13:31.765563784Z"
+    created: "2026-12-22T03:42:41.795849539Z"
     description: Fast, reliable, scalable, and easy to use open-source relational
       database system. MariaDB Server is intended for mission-critical, heavy-load
       production systems as well as for embedding into mass-deployed software. Highly
@@ -39,7 +39,7 @@ entries:
     version: 7.9.0
   - apiVersion: v1
     appVersion: 10.3.25
-    created: "2026-11-17T12:13:31.763908891Z"
+    created: "2026-12-22T03:42:41.794357728Z"
     description: Fast, reliable, scalable, and easy to use open-source relational
       database system. MariaDB Server is intended for mission-critical, heavy-load
       production systems as well as for embedding into mass-deployed software. Highly
@@ -65,7 +65,7 @@ entries:
     version: 7.7.0
   - apiVersion: v1
     appVersion: 10.3.25
-    created: "2026-11-17T12:13:31.761265289Z"
+    created: "2026-12-22T03:42:41.791593257Z"
     description: Fast, reliable, scalable, and easy to use open-source relational
       database system. MariaDB Server is intended for mission-critical, heavy-load
       production systems as well as for embedding into mass-deployed software. Highly
@@ -91,7 +91,7 @@ entries:
     version: 7.6.0
   - apiVersion: v1
     appVersion: 10.3.25
-    created: "2026-11-17T12:13:31.75944218Z"
+    created: "2026-12-22T03:42:41.790143393Z"
     description: Fast, reliable, scalable, and easy to use open-source relational
       database system. MariaDB Server is intended for mission-critical, heavy-load
       production systems as well as for embedding into mass-deployed software. Highly
@@ -128,7 +128,7 @@ entries:
       licenses: Apache-2.0
     apiVersion: v2
     appVersion: 2024.11.7
-    created: "2026-11-17T12:13:31.769884086Z"
+    created: "2026-12-22T03:42:41.800403479Z"
     dependencies:
     - name: common
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -158,7 +158,7 @@ entries:
     version: 3.5.0
   - apiVersion: v1
     appVersion: 2020.3.25
-    created: "2026-11-17T12:13:31.766666644Z"
+    created: "2026-12-22T03:42:41.796805759Z"
     description: MinIO is an object storage server, compatible with Amazon S3 cloud
       storage service, mainly used for storing unstructured data (such as photos,
       videos, log files, etc.)
@@ -182,8 +182,36 @@ entries:
     version: 3.3.0
   srm:
   - apiVersion: v2
+    appVersion: v2026.12.0
+    created: "2026-12-22T03:42:42.854563664Z"
+    dependencies:
+    - condition: features.mariadb
+      name: mariadb
+      repository: https://codedx.github.io/srm-k8s
+      version: 7.10.1
+    - condition: features.scanfarm
+      name: scan-services
+      repository: https://repo.blackduck.com/cloudnative
+      version: 2026.9.0
+    - condition: features.to
+      name: argo-workflows
+      repository: https://argoproj.github.io/argo-helm
+      version: 0.47.5
+    - condition: features.minio
+      name: minio
+      repository: https://codedx.github.io/srm-k8s
+      version: 3.5.0
+    description: Software Risk Manager
+    digest: b9655b6717c9300c621f7a99fb924b93b92dec8e60a1e4c15eeeee85d6628f51
+    icon: https://raw.githubusercontent.com/codedx/srm-k8s/refs/heads/main/docs/images/icon.svg
+    name: srm
+    type: application
+    urls:
+    - https://codedx.github.io/srm-k8s/srm-1.92.0.tgz
+    version: 1.92.0
+  - apiVersion: v2
     appVersion: v2026.9.3
-    created: "2026-11-17T12:13:32.866747376Z"
+    created: "2026-12-22T03:42:42.831657274Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -211,7 +239,7 @@ entries:
     version: 1.91.0
   - apiVersion: v2
     appVersion: v2026.9.2
-    created: "2026-11-17T12:13:32.842443396Z"
+    created: "2026-12-22T03:42:42.808112761Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -239,7 +267,7 @@ entries:
     version: 1.90.0
   - apiVersion: v2
     appVersion: v2026.9.1
-    created: "2026-11-17T12:13:32.808152553Z"
+    created: "2026-12-22T03:42:42.774001515Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -267,7 +295,7 @@ entries:
     version: 1.89.0
   - apiVersion: v2
     appVersion: v2026.9.0
-    created: "2026-11-17T12:13:32.783570194Z"
+    created: "2026-12-22T03:42:42.745484017Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -295,7 +323,7 @@ entries:
     version: 1.88.0
   - apiVersion: v2
     appVersion: v2026.6.5
-    created: "2026-11-17T12:13:32.752817883Z"
+    created: "2026-12-22T03:42:42.716954797Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -323,7 +351,7 @@ entries:
     version: 1.87.0
   - apiVersion: v2
     appVersion: v2026.6.4
-    created: "2026-11-17T12:13:32.740492075Z"
+    created: "2026-12-22T03:42:42.705766389Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -351,7 +379,7 @@ entries:
     version: 1.86.0
   - apiVersion: v2
     appVersion: v2026.6.3
-    created: "2026-11-17T12:13:32.728775091Z"
+    created: "2026-12-22T03:42:42.694565543Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -379,7 +407,7 @@ entries:
     version: 1.85.0
   - apiVersion: v2
     appVersion: v2026.6.2
-    created: "2026-11-17T12:13:32.716914043Z"
+    created: "2026-12-22T03:42:42.683418932Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -407,7 +435,7 @@ entries:
     version: 1.84.0
   - apiVersion: v2
     appVersion: v2026.6.1
-    created: "2026-11-17T12:13:32.705233294Z"
+    created: "2026-12-22T03:42:42.672299157Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -435,7 +463,7 @@ entries:
     version: 1.83.0
   - apiVersion: v2
     appVersion: v2026.6.0
-    created: "2026-11-17T12:13:32.693522802Z"
+    created: "2026-12-22T03:42:42.661164477Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -463,7 +491,7 @@ entries:
     version: 1.82.0
   - apiVersion: v2
     appVersion: v2026.3.6
-    created: "2026-11-17T12:13:32.680622056Z"
+    created: "2026-12-22T03:42:42.64983351Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -491,7 +519,7 @@ entries:
     version: 1.81.0
   - apiVersion: v2
     appVersion: v2026.3.5
-    created: "2026-11-17T12:13:32.669142358Z"
+    created: "2026-12-22T03:42:42.63856307Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -519,7 +547,7 @@ entries:
     version: 1.80.0
   - apiVersion: v2
     appVersion: v2026.3.4
-    created: "2026-11-17T12:13:32.648598842Z"
+    created: "2026-12-22T03:42:42.620052507Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -547,7 +575,7 @@ entries:
     version: 1.79.0
   - apiVersion: v2
     appVersion: v2026.3.3
-    created: "2026-11-17T12:13:32.638549661Z"
+    created: "2026-12-22T03:42:42.609013679Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -575,7 +603,7 @@ entries:
     version: 1.78.0
   - apiVersion: v2
     appVersion: v2026.3.2
-    created: "2026-11-17T12:13:32.626561082Z"
+    created: "2026-12-22T03:42:42.597859654Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -603,7 +631,7 @@ entries:
     version: 1.77.0
   - apiVersion: v2
     appVersion: v2026.3.1
-    created: "2026-11-17T12:13:32.614430195Z"
+    created: "2026-12-22T03:42:42.586977687Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -631,7 +659,7 @@ entries:
     version: 1.76.0
   - apiVersion: v2
     appVersion: v2026.3.0
-    created: "2026-11-17T12:13:32.602442446Z"
+    created: "2026-12-22T03:42:42.576121753Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -659,7 +687,7 @@ entries:
     version: 1.75.0
   - apiVersion: v2
     appVersion: v2025.12.2
-    created: "2026-11-17T12:13:32.59032748Z"
+    created: "2026-12-22T03:42:42.565407195Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -687,7 +715,7 @@ entries:
     version: 1.74.0
   - apiVersion: v2
     appVersion: v2025.12.1
-    created: "2026-11-17T12:13:32.578245882Z"
+    created: "2026-12-22T03:42:42.554225123Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -715,7 +743,7 @@ entries:
     version: 1.73.0
   - apiVersion: v2
     appVersion: v2025.12.0
-    created: "2026-11-17T12:13:32.566145514Z"
+    created: "2026-12-22T03:42:42.543739489Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -743,7 +771,7 @@ entries:
     version: 1.72.1
   - apiVersion: v2
     appVersion: v2025.12.0
-    created: "2026-11-17T12:13:32.554219946Z"
+    created: "2026-12-22T03:42:42.532011924Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -771,7 +799,7 @@ entries:
     version: 1.72.0
   - apiVersion: v2
     appVersion: v2025.9.6
-    created: "2026-11-17T12:13:32.540952456Z"
+    created: "2026-12-22T03:42:42.521317729Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -799,7 +827,7 @@ entries:
     version: 1.71.0
   - apiVersion: v2
     appVersion: v2025.9.5
-    created: "2026-11-17T12:13:32.529628423Z"
+    created: "2026-12-22T03:42:42.509970471Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -827,7 +855,7 @@ entries:
     version: 1.70.0
   - apiVersion: v2
     appVersion: v2025.9.4
-    created: "2026-11-17T12:13:32.510715492Z"
+    created: "2026-12-22T03:42:42.491777687Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -855,7 +883,7 @@ entries:
     version: 1.69.0
   - apiVersion: v2
     appVersion: v2025.9.3
-    created: "2026-11-17T12:13:32.498721638Z"
+    created: "2026-12-22T03:42:42.480375813Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -883,7 +911,7 @@ entries:
     version: 1.68.0
   - apiVersion: v2
     appVersion: v2025.9.2
-    created: "2026-11-17T12:13:32.486585917Z"
+    created: "2026-12-22T03:42:42.468945191Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -911,7 +939,7 @@ entries:
     version: 1.67.0
   - apiVersion: v2
     appVersion: v2025.9.1
-    created: "2026-11-17T12:13:32.474666964Z"
+    created: "2026-12-22T03:42:42.457578876Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -939,7 +967,7 @@ entries:
     version: 1.66.0
   - apiVersion: v2
     appVersion: v2025.9.0
-    created: "2026-11-17T12:13:32.462620378Z"
+    created: "2026-12-22T03:42:42.446132217Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -967,7 +995,7 @@ entries:
     version: 1.65.0
   - apiVersion: v2
     appVersion: v2025.9.0
-    created: "2026-11-17T12:13:32.450490556Z"
+    created: "2026-12-22T03:42:42.434794738Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -995,7 +1023,7 @@ entries:
     version: 1.64.1
   - apiVersion: v2
     appVersion: v2025.9.0
-    created: "2026-11-17T12:13:32.438504511Z"
+    created: "2026-12-22T03:42:42.423438817Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1023,7 +1051,7 @@ entries:
     version: 1.64.0
   - apiVersion: v2
     appVersion: v2025.6.4
-    created: "2026-11-17T12:13:32.426535819Z"
+    created: "2026-12-22T03:42:42.411904479Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1051,7 +1079,7 @@ entries:
     version: 1.63.0
   - apiVersion: v2
     appVersion: v2025.6.3
-    created: "2026-11-17T12:13:32.413024061Z"
+    created: "2026-12-22T03:42:42.40096285Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1079,7 +1107,7 @@ entries:
     version: 1.62.0
   - apiVersion: v2
     appVersion: v2025.6.2
-    created: "2026-11-17T12:13:32.403100251Z"
+    created: "2026-12-22T03:42:42.389504562Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1107,7 +1135,7 @@ entries:
     version: 1.61.0
   - apiVersion: v2
     appVersion: v2025.6.1
-    created: "2026-11-17T12:13:32.39017861Z"
+    created: "2026-12-22T03:42:42.37833866Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1135,7 +1163,7 @@ entries:
     version: 1.60.0
   - apiVersion: v2
     appVersion: v2025.6.0
-    created: "2026-11-17T12:13:32.368635033Z"
+    created: "2026-12-22T03:42:42.355528683Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1163,7 +1191,7 @@ entries:
     version: 1.59.0
   - apiVersion: v2
     appVersion: v2025.3.7
-    created: "2026-11-17T12:13:32.356877278Z"
+    created: "2026-12-22T03:42:42.340486833Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1191,7 +1219,7 @@ entries:
     version: 1.58.0
   - apiVersion: v2
     appVersion: v2025.3.7
-    created: "2026-11-17T12:13:32.345137966Z"
+    created: "2026-12-22T03:42:42.329157676Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1219,7 +1247,7 @@ entries:
     version: 1.57.0
   - apiVersion: v2
     appVersion: v2025.3.6
-    created: "2026-11-17T12:13:32.333441425Z"
+    created: "2026-12-22T03:42:42.31862048Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1247,7 +1275,7 @@ entries:
     version: 1.56.0
   - apiVersion: v2
     appVersion: v2025.3.5
-    created: "2026-11-17T12:13:32.321040483Z"
+    created: "2026-12-22T03:42:42.308074548Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1275,7 +1303,7 @@ entries:
     version: 1.55.0
   - apiVersion: v2
     appVersion: v2025.3.5
-    created: "2026-11-17T12:13:32.309098966Z"
+    created: "2026-12-22T03:42:42.297964664Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1303,7 +1331,7 @@ entries:
     version: 1.54.0
   - apiVersion: v2
     appVersion: v2025.3.4
-    created: "2026-11-17T12:13:32.297399323Z"
+    created: "2026-12-22T03:42:42.288473788Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1331,7 +1359,7 @@ entries:
     version: 1.53.0
   - apiVersion: v2
     appVersion: v2025.3.3
-    created: "2026-11-17T12:13:32.282256189Z"
+    created: "2026-12-22T03:42:42.277584001Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1359,7 +1387,7 @@ entries:
     version: 1.52.0
   - apiVersion: v2
     appVersion: v2025.3.2
-    created: "2026-11-17T12:13:32.270778924Z"
+    created: "2026-12-22T03:42:42.266661466Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1387,7 +1415,7 @@ entries:
     version: 1.51.0
   - apiVersion: v2
     appVersion: v2025.3.1
-    created: "2026-11-17T12:13:32.259274893Z"
+    created: "2026-12-22T03:42:42.255717788Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1415,7 +1443,7 @@ entries:
     version: 1.50.0
   - apiVersion: v2
     appVersion: v2025.3.0
-    created: "2026-11-17T12:13:32.239738127Z"
+    created: "2026-12-22T03:42:42.235952338Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1443,7 +1471,7 @@ entries:
     version: 1.49.0
   - apiVersion: v2
     appVersion: v2024.12.3
-    created: "2026-11-17T12:13:32.228477397Z"
+    created: "2026-12-22T03:42:42.225315049Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1471,7 +1499,7 @@ entries:
     version: 1.48.0
   - apiVersion: v2
     appVersion: v2024.12.2
-    created: "2026-11-17T12:13:32.217015504Z"
+    created: "2026-12-22T03:42:42.215043775Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1499,7 +1527,7 @@ entries:
     version: 1.47.0
   - apiVersion: v2
     appVersion: v2024.12.1
-    created: "2026-11-17T12:13:32.205411796Z"
+    created: "2026-12-22T03:42:42.204564085Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1527,7 +1555,7 @@ entries:
     version: 1.46.0
   - apiVersion: v2
     appVersion: v2024.12.1
-    created: "2026-11-17T12:13:32.194088219Z"
+    created: "2026-12-22T03:42:42.194355839Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1555,7 +1583,7 @@ entries:
     version: 1.45.0
   - apiVersion: v2
     appVersion: v2024.12.1
-    created: "2026-11-17T12:13:32.182618786Z"
+    created: "2026-12-22T03:42:42.183883298Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1583,7 +1611,7 @@ entries:
     version: 1.44.0
   - apiVersion: v2
     appVersion: v2024.12.1
-    created: "2026-11-17T12:13:32.170670697Z"
+    created: "2026-12-22T03:42:42.173882755Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1611,7 +1639,7 @@ entries:
     version: 1.43.0
   - apiVersion: v2
     appVersion: v2024.12.0
-    created: "2026-11-17T12:13:32.159463214Z"
+    created: "2026-12-22T03:42:42.162825736Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1639,7 +1667,7 @@ entries:
     version: 1.42.0
   - apiVersion: v2
     appVersion: v2024.9.6
-    created: "2026-11-17T12:13:32.150567811Z"
+    created: "2026-12-22T03:42:42.155762708Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1667,7 +1695,7 @@ entries:
     version: 1.41.0
   - apiVersion: v2
     appVersion: v2024.9.5
-    created: "2026-11-17T12:13:32.141414546Z"
+    created: "2026-12-22T03:42:42.146874199Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1695,7 +1723,7 @@ entries:
     version: 1.40.0
   - apiVersion: v2
     appVersion: v2024.9.4.1
-    created: "2026-11-17T12:13:32.124211399Z"
+    created: "2026-12-22T03:42:42.130196037Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1723,7 +1751,7 @@ entries:
     version: 1.39.0
   - apiVersion: v2
     appVersion: v2024.9.4
-    created: "2026-11-17T12:13:32.116001329Z"
+    created: "2026-12-22T03:42:42.120422143Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1751,7 +1779,7 @@ entries:
     version: 1.38.0
   - apiVersion: v2
     appVersion: v2024.9.3
-    created: "2026-11-17T12:13:32.105845563Z"
+    created: "2026-12-22T03:42:42.112233308Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1779,7 +1807,7 @@ entries:
     version: 1.37.0
   - apiVersion: v2
     appVersion: v2024.9.3
-    created: "2026-11-17T12:13:32.095838234Z"
+    created: "2026-12-22T03:42:42.10295876Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1807,7 +1835,7 @@ entries:
     version: 1.36.0
   - apiVersion: v2
     appVersion: v2024.9.3
-    created: "2026-11-17T12:13:32.085902906Z"
+    created: "2026-12-22T03:42:42.093961673Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1835,7 +1863,7 @@ entries:
     version: 1.35.0
   - apiVersion: v2
     appVersion: v2024.9.2
-    created: "2026-11-17T12:13:32.076332772Z"
+    created: "2026-12-22T03:42:42.084303112Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1863,7 +1891,7 @@ entries:
     version: 1.34.0
   - apiVersion: v2
     appVersion: v2024.9.2
-    created: "2026-11-17T12:13:32.066948665Z"
+    created: "2026-12-22T03:42:42.074705306Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1891,7 +1919,7 @@ entries:
     version: 1.33.0
   - apiVersion: v2
     appVersion: v2024.9.2
-    created: "2026-11-17T12:13:32.057454882Z"
+    created: "2026-12-22T03:42:42.0654948Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1919,7 +1947,7 @@ entries:
     version: 1.32.0
   - apiVersion: v2
     appVersion: v2024.9.0
-    created: "2026-11-17T12:13:32.049084565Z"
+    created: "2026-12-22T03:42:42.056008803Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1947,7 +1975,7 @@ entries:
     version: 1.31.0
   - apiVersion: v2
     appVersion: v2024.6.4
-    created: "2026-11-17T12:13:32.039082333Z"
+    created: "2026-12-22T03:42:42.046342977Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -1975,7 +2003,7 @@ entries:
     version: 1.30.0
   - apiVersion: v2
     appVersion: v2024.6.3
-    created: "2026-11-17T12:13:32.018245428Z"
+    created: "2026-12-22T03:42:42.030635132Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2003,7 +2031,7 @@ entries:
     version: 1.29.1
   - apiVersion: v2
     appVersion: v2024.6.3
-    created: "2026-11-17T12:13:32.007572958Z"
+    created: "2026-12-22T03:42:42.021244862Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2031,7 +2059,7 @@ entries:
     version: 1.29.0
   - apiVersion: v2
     appVersion: v2024.6.2
-    created: "2026-11-17T12:13:31.998705556Z"
+    created: "2026-12-22T03:42:42.011947111Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2059,7 +2087,7 @@ entries:
     version: 1.28.0
   - apiVersion: v2
     appVersion: 2024.6.1
-    created: "2026-11-17T12:13:31.990054854Z"
+    created: "2026-12-22T03:42:42.003070209Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2087,7 +2115,7 @@ entries:
     version: 1.27.0
   - apiVersion: v2
     appVersion: 2024.6.0
-    created: "2026-11-17T12:13:31.980005545Z"
+    created: "2026-12-22T03:42:41.994252501Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2115,7 +2143,7 @@ entries:
     version: 1.26.0
   - apiVersion: v2
     appVersion: 2024.3.5
-    created: "2026-11-17T12:13:31.968284342Z"
+    created: "2026-12-22T03:42:41.985254871Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2143,7 +2171,7 @@ entries:
     version: 1.25.0
   - apiVersion: v2
     appVersion: 2024.3.4
-    created: "2026-11-17T12:13:31.958655372Z"
+    created: "2026-12-22T03:42:41.977660559Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2171,7 +2199,7 @@ entries:
     version: 1.24.0
   - apiVersion: v2
     appVersion: 2024.3.3
-    created: "2026-11-17T12:13:31.949507522Z"
+    created: "2026-12-22T03:42:41.968498391Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2199,7 +2227,7 @@ entries:
     version: 1.23.0
   - apiVersion: v2
     appVersion: 2024.3.2
-    created: "2026-11-17T12:13:31.94000744Z"
+    created: "2026-12-22T03:42:41.959187629Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2227,7 +2255,7 @@ entries:
     version: 1.22.2
   - apiVersion: v2
     appVersion: 2024.3.2
-    created: "2026-11-17T12:13:31.932044392Z"
+    created: "2026-12-22T03:42:41.948499387Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2255,7 +2283,7 @@ entries:
     version: 1.22.1
   - apiVersion: v2
     appVersion: 2024.3.2
-    created: "2026-11-17T12:13:31.922229315Z"
+    created: "2026-12-22T03:42:41.940207131Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2283,7 +2311,7 @@ entries:
     version: 1.22.0
   - apiVersion: v2
     appVersion: 2024.3.2
-    created: "2026-11-17T12:13:31.912309699Z"
+    created: "2026-12-22T03:42:41.931756718Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2311,7 +2339,7 @@ entries:
     version: 1.21.1
   - apiVersion: v2
     appVersion: 2024.3.2
-    created: "2026-11-17T12:13:31.90308104Z"
+    created: "2026-12-22T03:42:41.92296418Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2339,7 +2367,7 @@ entries:
     version: 1.20.1
   - apiVersion: v2
     appVersion: 2024.3.1
-    created: "2026-11-17T12:13:31.892512712Z"
+    created: "2026-12-22T03:42:41.914312687Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2367,7 +2395,7 @@ entries:
     version: 1.20.0
   - apiVersion: v2
     appVersion: 2024.3.0
-    created: "2026-11-17T12:13:31.876564589Z"
+    created: "2026-12-22T03:42:41.898158556Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2395,7 +2423,7 @@ entries:
     version: 1.19.1
   - apiVersion: v2
     appVersion: 2024.3.0
-    created: "2026-11-17T12:13:31.867334679Z"
+    created: "2026-12-22T03:42:41.891024293Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2423,7 +2451,7 @@ entries:
     version: 1.19.0
   - apiVersion: v2
     appVersion: 2023.12.6
-    created: "2026-11-17T12:13:31.85838793Z"
+    created: "2026-12-22T03:42:41.882188114Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2451,7 +2479,7 @@ entries:
     version: 1.18.1
   - apiVersion: v2
     appVersion: 2023.12.6
-    created: "2026-11-17T12:13:31.849422852Z"
+    created: "2026-12-22T03:42:41.873466787Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2479,7 +2507,7 @@ entries:
     version: 1.18.0
   - apiVersion: v2
     appVersion: 2023.12.4
-    created: "2026-11-17T12:13:31.840646808Z"
+    created: "2026-12-22T03:42:41.865521621Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2507,7 +2535,7 @@ entries:
     version: 1.16.0
   - apiVersion: v2
     appVersion: 2023.12.3
-    created: "2026-11-17T12:13:31.833138906Z"
+    created: "2026-12-22T03:42:41.85830901Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2535,7 +2563,7 @@ entries:
     version: 1.15.0
   - apiVersion: v2
     appVersion: 2023.12.2
-    created: "2026-11-17T12:13:31.823801811Z"
+    created: "2026-12-22T03:42:41.849483981Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2563,7 +2591,7 @@ entries:
     version: 1.14.0
   - apiVersion: v2
     appVersion: 2023.12.2
-    created: "2026-11-17T12:13:31.814720867Z"
+    created: "2026-12-22T03:42:41.840827281Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2591,7 +2619,7 @@ entries:
     version: 1.13.0
   - apiVersion: v2
     appVersion: 2023.12.1
-    created: "2026-11-17T12:13:31.805708603Z"
+    created: "2026-12-22T03:42:41.833071068Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2619,7 +2647,7 @@ entries:
     version: 1.12.1
   - apiVersion: v2
     appVersion: 2023.12.1
-    created: "2026-11-17T12:13:31.797924526Z"
+    created: "2026-12-22T03:42:41.825664764Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2647,7 +2675,7 @@ entries:
     version: 1.12.0
   - apiVersion: v2
     appVersion: 2023.12.0
-    created: "2026-11-17T12:13:31.78912344Z"
+    created: "2026-12-22T03:42:41.816994289Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2675,7 +2703,7 @@ entries:
     version: 1.11.0
   - apiVersion: v2
     appVersion: 2023.8.8
-    created: "2026-11-17T12:13:31.778872012Z"
+    created: "2026-12-22T03:42:41.808770845Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2703,7 +2731,7 @@ entries:
     version: 1.10.0
   - apiVersion: v2
     appVersion: 2023.8.7
-    created: "2026-11-17T12:13:32.815873894Z"
+    created: "2026-12-22T03:42:42.783270222Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2731,7 +2759,7 @@ entries:
     version: 1.9.0
   - apiVersion: v2
     appVersion: 2023.8.7
-    created: "2026-11-17T12:13:32.657406675Z"
+    created: "2026-12-22T03:42:42.628684775Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2759,7 +2787,7 @@ entries:
     version: 1.8.0
   - apiVersion: v2
     appVersion: 2023.8.6
-    created: "2026-11-17T12:13:32.518351708Z"
+    created: "2026-12-22T03:42:42.499113298Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2787,7 +2815,7 @@ entries:
     version: 1.7.0
   - apiVersion: v2
     appVersion: 2023.8.6
-    created: "2026-11-17T12:13:32.378071787Z"
+    created: "2026-12-22T03:42:42.364931345Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2815,7 +2843,7 @@ entries:
     version: 1.6.0
   - apiVersion: v2
     appVersion: 2023.8.5
-    created: "2026-11-17T12:13:32.247573215Z"
+    created: "2026-12-22T03:42:42.244997187Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2843,7 +2871,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: 2023.8.4
-    created: "2026-11-17T12:13:32.132989534Z"
+    created: "2026-12-22T03:42:42.138314973Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2871,7 +2899,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: 2023.8.3
-    created: "2026-11-17T12:13:32.027376801Z"
+    created: "2026-12-22T03:42:42.037599071Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2899,7 +2927,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: 2023.8.1
-    created: "2026-11-17T12:13:31.883872495Z"
+    created: "2026-12-22T03:42:41.906188301Z"
     dependencies:
     - condition: features.mariadb
       name: mariadb
@@ -2925,4 +2953,4 @@ entries:
     urls:
     - https://codedx.github.io/srm-k8s/srm-1.2.0.tgz
     version: 1.2.0
-generated: "2026-11-17T12:13:31.754372534Z"
+generated: "2026-12-22T03:42:41.78637319Z"
